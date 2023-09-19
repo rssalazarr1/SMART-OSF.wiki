@@ -18,10 +18,6 @@ We extend a warm welcome as you embark on the journey of setting up your account
    
 6. **Changing project visibility:**
 
-7. **Sharing the project:**
-
-8. **Discovering new projects:**
-
-#### References
+**_References_**
 
 1.
